@@ -2,8 +2,7 @@
 
 _Snapshot: adversarial figures as of the most recent fold on any cell inside
 them, 2026-08-28. Rounds have run and folded since, all on families held off
-the roster, so none of them enters the figures below. Toolchain and method
-notes refreshed 2026-10-30. Refreshed per release run during the
+the roster, so none of them enters the figures below. Toolchain and method notes refreshed 2026-11-13. Refreshed per release run during the
 2026-06-01 → 2026-12-01 drive window. Sections below keep the wording of the
 refresh that added them, so "this cycle" in a section means the cycle that
 section was written in. Only the Overall section speaks for the current one._
@@ -12,19 +11,20 @@ Release-narrative status of the Lean4 focus-area syllabus. Companion to the
 [README](./README.md), not a substitute.
 
 ## Overall
-The scoreboard did not move this cycle; every figure below was read from the
-current status emit and came out the same. Six adversarial rounds ran, all on
-families held off the roster, so none enters a figure on this page. One folded
-and closed its cell. The other five were refused at the fold, as the rule that
-refuses them said they would be. The count of families held off the roster is
-unchanged at ten.
+The scoreboard did not move this cycle, and no adversarial round ran on this
+axis. Every figure below was read from the current status emit and came out
+the same. The count of families held off the roster is unchanged at ten.
 
-The verdict re-grade this page said had not run has now run on one of two
-machines, and the grader then moved twice, so nothing it discharged is still
-discharged. No frozen verdict reads trusted today. Three defects surfaced inside
-the rounds and are filed uncured, and one of them flatters the constructive
-side. Six claims carried on this page and the README were corrected. Two of
-those were never accurate as written.
+The grader that every kernel's independence audit shares changed again this
+cycle, in work on another axis. A re-grade record discharges only against the
+grader that is live when it is read, so nothing a re-grade had discharged is
+discharged now, and no frozen verdict reads trusted. No verdict was frozen on
+this axis this cycle, so the verdict census later on this page was not
+re-taken. It is stated at the refresh that measured it.
+
+Two sentences carried from the last refresh were re-anchored to the date they
+were written, because their wording pointed at whichever cycle was current.
+No published figure changed.
 
 The certification badge fell from twenty of twenty-two to eighteen in an
 earlier cycle. Under the same cumulative rule, nothing since has reversed it.
@@ -530,8 +530,7 @@ verdict by default.
 Then the shared grader changed twice, the first time the same day. A re-grade
 record discharges only against the grader that is live now, so all 17 records
 stopped discharging anything. The two verdicts this page last reported as trusted
-read untrusted, as the page said they would. Measured this refresh over every
-frozen independence verdict in the tree, 56 verdicts across nine example cells: 0
+read untrusted, as the page said they would. Measured at the 2026-10-30 refresh over every frozen independence verdict in the tree, 56 verdicts across nine example cells: 0
 read trusted, 46 read untrusted against the live grader, and 10 predate the grader
 stamp and carry no grader identity. The on-roster cells hold three of those 56, all
 untrusted. None of the 46 is evidence for the tier it once supported until a
@@ -1073,8 +1072,7 @@ log is the change record.
   here is emitted by the build; and the statement that every falsifiable claim is
   re-derived at each refresh. The first three were true when written. The fourth went
   stale by its own wording. The last two were basis errors, carried through many
-  refreshes, and no gate could have caught them: each is a universal claim that
-  contains no barred token.
+  refreshes, and no gate could have caught them: each is a universal claim that contains no barred token. At the 2026-11-13 refresh, two, both stale by their own wording: the README's statement that a cell was retired from the lane's rotation "this cycle", and this page's census of frozen verdicts stated as measured "this refresh". Each now carries the date it was true on. Neither changed a figure.
 
 ## Contact
 [github.com/quantapix](https://github.com/quantapix) — open an issue on any repo

@@ -330,8 +330,7 @@ enumerates the architectural surface only; the axis's memory- and
 session-substrate theorems are tracked privately and are deliberately absent
 from the public syllabus. A fourth family — the context-operations cells,
 which model what an automated agent is given to work from — landed in an
-earlier cycle, one of them on a negative result. One of its cells, held off the roster, was retired from the
-lane's rotation this cycle after a closing round judged green. Findings remain
+earlier cycle, one of them on a negative result. One of its cells, held off the roster, was retired from the lane's rotation in the cycle that ended 2026-10-30, after a closing round judged green. Findings remain
 open on its record and stay there. The lane has since worked other cells, also
 held off the roster, and none of that enters the published figures; see
 [STATUS](./STATUS.md).
