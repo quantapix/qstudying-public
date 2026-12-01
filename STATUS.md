@@ -2,8 +2,7 @@
 
 _Snapshot: adversarial figures as of the most recent fold on any cell inside
 them, 2026-08-28. Rounds have run and folded since, all on families held off
-the roster, so none of them enters the figures below. Toolchain and method notes refreshed 2026-11-13. Refreshed per release run during the
-2026-06-01 → 2026-12-01 drive window. Sections below keep the wording of the
+the roster, so none of them enters the figures below. Toolchain and method notes refreshed 2026-11-13. Refreshed per release run. Sections below keep the wording of the
 refresh that added them, so "this cycle" in a section means the cycle that
 section was written in. Only the Overall section speaks for the current one._
 
